@@ -14,6 +14,12 @@ El piloto no presenta ofertas, no determina elegibilidad y no envía propuestas 
 - **Documentación de la API:** https://open.gsa.gov/api/get-opportunities-public-api/
 - **Guía del piloto:** [docs/PILOT.md](docs/PILOT.md)
 
+## Cómo leer un resultado antes de cotizar
+
+Supón que tu perfil incluye NAICS **541512** y la capacidad **data migration**. Si un aviso coincide en NAICS y el título contiene esa capacidad, la regla del **piloto web** le asigna 60 puntos: 50 por el código y 10 por la frase. Es un ejemplo ficticio, no una licitación abierta. Una persona todavía debe consultar el aviso oficial y comprobar plazos, requisitos y capacidad de entrega.
+
+Este repositorio contiene el piloto privado y los paquetes TypeScript; no es el mismo flujo de la demo que vive en el repositorio organizacional. Para revisar la lógica sin consultar SAM.gov, instala con `npm ci` y ejecuta `npm run test:pilot`. Consulta la [guía del piloto](docs/PILOT.md) para conocer los límites. Si te sirve para evaluar avisos, puedes guardar el proyecto con una estrella.
+
 ## Estado actual
 
 **Estado:** Piloto privado de búsqueda asistida.
