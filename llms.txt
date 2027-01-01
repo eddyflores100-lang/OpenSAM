@@ -1,0 +1,15 @@
+# OpenSAM
+
+> AliceLabs LLC project for assisted research of U.S. federal contracting opportunities from SAM.gov. OpenSAM is independent of the U.S. government and GSA.
+
+## Public resources
+- [OpenSAM website](https://opensam.us/): public product overview.
+- [OpenSAM source and usage documentation](https://github.com/eddyflores100-lang/OpenSAM): private pilot architecture, TypeScript packages, constraints and setup.
+- [Pilot guide](https://github.com/eddyflores100-lang/OpenSAM/blob/main/docs/PILOT.md): scope, access and human review.
+- [SAM.gov](https://sam.gov/): official source of solicitations and requirements.
+- [GSA Opportunities API documentation](https://open.gsa.gov/api/get-opportunities-public-api/): official upstream data interface.
+
+## Agent access and limits
+The public website is informational. The documented pilot requires authorized access and server-side credentials. No unauthenticated OpenSAM MCP or public API is advertised here. Do not treat a matching score as eligibility, award probability or permission to submit a bid. Verify all notices and deadlines against the official source. Never transmit private credentials or submit proposals without human authorization.
+
+Contact: https://alicelabs.site/
